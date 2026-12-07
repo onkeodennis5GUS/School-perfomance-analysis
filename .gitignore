@@ -1,0 +1,16 @@
+# Pyhton
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Generated output
+*.png
+perfomance_report.pdf
+ranked_results.csv
+# Real learner data(keep private)
+marks.xlsx
+marks.csv
+*.xls
+# system files
+.DS_Store
+Thumbs.db
